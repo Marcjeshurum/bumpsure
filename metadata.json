@@ -1,0 +1,6 @@
+{
+  "name": "BumpSure",
+  "description": "BumpSure is a globally accessible maternal health ecosystem. We fuse artificial intelligence with local cultural intelligence to create a personal, predictive, and protective companion for women.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
